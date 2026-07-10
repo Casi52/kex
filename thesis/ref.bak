@@ -1,0 +1,345 @@
+towers2024gymnasium:
+  type: repository
+  title: "Gymnasium: A Standard Interface for Reinforcement Learning Environments"
+  author:
+    - name: Mark Towers
+    - name: Ariel Kwiatkowski
+    - name: Jordan Terry
+    - name: John U. Balis
+    - name: Gianluca De Cola
+    - name: Tristan Deleu
+    - name: Manuel Goulão
+    - name: Andreas Kallinteris
+    - name: Markus Krimmel
+    - name: Arjun KG
+    - name: others
+  journal: "arXiv preprint arXiv:2407.17032"
+  date: 2024
+  doi: 10.48550/arXiv.2407.17032
+  serial-number:
+    doi: 10.48550/arXiv.2407.17032
+
+kamali_Q_and_Genetic:
+  type: article
+  title: "Using Q-Learning and Genetic Algorithms to Improve the Efficiency of Weight Adjustments for Optimal Control and Design Problems"
+  author:
+    - name: Kaivan Kamali
+    - name: L. J. Jiang
+    - name: John Yen
+    - name: K. W. Wang
+  journal: "Journal of Computing and Information Science in Engineering"
+  volume: 7
+  number: 4
+  pages: "302-308"
+  date: 2007
+  month: 4
+  doi: "10.1115/1.2739502"
+  serial-number:
+    doi: "10.1115/1.2739502"
+  url: "https://doi.org/10.1115/1.2739502"
+  abstract: |
+    In traditional optimal control and design problems, the control gains and design parameters are usually derived to minimize a cost function reflecting the system performance and control effort. One major challenge of such approaches is the selection of weighting matrices in the cost function, which are usually determined via trial-and-error and human intuition. While various techniques have been proposed to automate the weight selection process, they either can not address complex design problems or suffer from slow convergence rate and high computational costs. We propose a layered approach based on Q-learning, a reinforcement learning technique, on top of genetic algorithms (GA) to determine the best weightings for optimal control and design problems. The layered approach allows for reuse of knowledge. Knowledge obtained via Q-learning in a design problem can be used to speed up the convergence rate of a similar design problem. Moreover, the layered approach allows for solving optimizations that cannot be solved by GA alone. To test the proposed method, we perform numerical experiments on a sample active-passive hybrid vibration control problem, namely adaptive structures with active-passive hybrid piezoelectric networks. These numerical experiments show that the proposed Q-learning scheme is a promising approach for automation of weight selection for complex design problems.
+
+milicevic_Genetic_RL_Overview:
+  type: chapter
+  title: "Overview of the Integration of Genetic Algorithms and Reinforcement Learning Techniques"
+  author:
+    - name: Bogdan Milićević
+    - name: Vladimir Milovanović
+    - name: Miljan Milošević
+    - name: Nenad Filipović
+  parent:
+    title: "Serbian International Conference on Applied Artificial Intelligence"
+  pages: "74-80"
+  date: 2024
+  publisher: Springer
+  doi: 10.1007/978-3-031-68831-2_10
+  serial-number:
+    doi: 10.1007/978-3-031-68831-2_10
+
+mathew2012genetic:
+  type: article
+  title: "Genetic algorithm"
+  author:
+    - name: Tom V Mathew
+  journal: "Report submitted at IIT Bombay"
+  volume: 53
+  pages: "18-19"
+  date: 2012
+  url: https://www.civil.iitb.ac.in/tvm/1100_LnTse/136_lntse/plain/plain.html
+
+sheikh2023artificial:
+  type: chapter
+  title: "Artificial intelligence: definition and background"
+  author:
+    - name: "Haroon Sheikh"
+    - name: "Corien Prins"
+    - name: "Erik Schrijvers"
+  parent:
+    title: "Mission Ai"
+  pages: "15-41"
+  date: 2023
+  publisher: "Springer"
+  doi: 10.1007/978-3-031-21448-1_2
+  serial-number:
+    doi: 10.1007/978-3-031-21448-1_2
+
+birba2020comparative:
+  type: misc
+  title: "A Comparative study of data splitting algorithms for machine learning model selection"
+  author:
+    - name: "Delwende Eliane Birba"
+  date: 2020
+  url: https://www.semanticscholar.org/search?q=A%20Comparative%20study%20of%20data%20splitting%20algorithms%20for%20machine%20learning%20model%20selection
+
+xiao_rl:
+  type: book
+  title: "Reinforcement Learning: Theory and Python Implementation"
+  author:
+    - name: Zhiqing Xiao
+  publisher: Springer
+  location: Singapore
+  date: 2024
+  edition: "First edition"
+  isbn: "981-19-4933-6"
+  language: eng
+  doi: 10.1007/978-981-99-8480-0
+  serial-number:
+    doi: 10.1007/978-981-99-8480-0
+  abstract: |
+    Reinforcement Learning: Theory and Python Implementation is a tutorial book on reinforcement learning, with explanations of both theory and applications. Starting from a uniform mathematical framework, this book derives the theory of modern reinforcement learning systematically and introduces all mainstream reinforcement learning algorithms such as PPO, SAC, and MuZero. It also covers key technologies of GPT training such as RLHF, IRL, and PbRL. Every chapter is accompanied by high-quality implementations, and all implementations of deep reinforcement learning algorithms are with both TensorFlow and PyTorch. Codes can be found on GitHub along with their results and are runnable on a conventional laptop with either Windows, macOS, or Linux. This book is intended for readers who want to learn reinforcement learning systematically and apply reinforcement learning to practical applications. It is also ideal to academical researchers who seek theoretical foundation or algorithm enhancement in their cutting-edge AI research.
+
+sutton_rl:
+  type: book
+  title: "Reinforcement learning: an introduction"
+  author:
+    - name: Richard S. Sutton
+    - name: Andrew G. Barto
+  publisher: "The MIT Press"
+  location: "Cambridge, Massachusetts"
+  edition: "Second edition."
+  isbn: "9780262352703"
+  date: 2018
+  url: http://incompleteideas.net/book/the-book-2nd.html
+
+alhijawi:
+  type: article
+  title: "Genetic algorithms: theory, genetic operators, solutions, and applications"
+  author:
+    - name: Bushra Alhijawi
+    - name: Arafat Awajan
+  journal: "Evolutionary intelligence"
+  volume: 17
+  issue: 3
+  page-range: "1245-1256"
+  publisher: "Springer Berlin Heidelberg"
+  date: 2024
+  doi: 10.1007/s12065-024-00974-2
+  serial-number:
+    doi: 10.1007/s12065-024-00974-2
+
+openai_rl:
+  type: web
+  title: "Part 1: Key Concepts in Reinforcement Learning"
+  author:
+    - name: OpenAI
+  date: 2018
+  url: "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#key-concepts-and-terminology"
+  publisher: OpenAI
+  note: "Educational documentation introducing core reinforcement learning concepts such as agents, environments, policies, and Markov Decision Processes."
+
+rl_mdp_math_reference:
+  type: web
+  title: "Markov Decision Processes (MDPs)"
+  author:
+    - name: Reinforcement Learning Math
+  url: "https://reinforcement-learning-math.readthedocs.io/en/latest/mdp.html#id3"
+  publisher: Read the Docs
+  note: "Mathematical overview of Markov Decision Processes, including formal definitions, properties, and references for reinforcement learning and stochastic processes."
+
+berkeley_mdp:
+  type: book
+  title: "Introduction to Artificial Intelligence"
+  author:
+    - name: Nikhil Sharma
+    - name: Josh Hug
+    - name: Jacky Liang
+    - name: Henry Zhu
+  url: "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html"
+
+zhou_ml:
+  type: book
+  date: 2021
+  author:
+  - name: Zhi-Hua Zhou 
+  address: Gateway East, Singapore
+  booktitle: Machine learning
+  isbn: 981-15-1967-6
+  keywords: Machine learning
+  language: eng
+  publisher: Springer
+  title: Machine learning 
+  doi: 10.1007/978-981-15-1967-3
+  serial-number:
+    doi: 10.1007/978-981-15-1967-3
+
+LiJuan2020UCSA:
+  type: article
+  date: 2020
+  author: 
+  - name: "Juan Li" 
+  - name: "Dan-dan Xiao" 
+  - name: "Hong Lei" 
+  - name: "Ting Zhang" 
+  - name: "Tian Tian"
+  issn: "2227-7390"
+  journal: "Mathematics (Basel)"
+  keywords: "Mutation ;  Nonconvex programming"
+  language: "eng"
+  number: "2"
+  pages: "149-"
+  publisher: "MDPI AG"
+  title: "Using Cuckoo Search Algorithm with Q-Learning and Genetic Operation to Solve the Problem of Logistics Distribution Center Location"
+  volume: "8"
+  doi: 10.3390/math8020149
+  serial-number:
+    doi: 10.3390/math8020149
+
+Sinha2023:
+  type: article
+  author: 
+  - name: "Sourav Sinha"
+  - name: "Shristi Sinha"
+  - name: "Bobbinpreet Kaur" 
+  - name: "Sheenam"
+  booktitle: "2023 7th International Conference on Electronics, Materials Engineering & Nano-Technology (IEMENTech)"
+  title: "Impact of Artificial Intelligence on Work" 
+  date: 2023
+  volume: ""
+  number: ""
+  pages: "1-6"
+  keywords: "Surveys;Productivity;Machine learning algorithms;Employment;Prediction algorithms;Artificial intelligence;Task analysis;artificial intelligence (AI);work;automation;efficiency;productivity;job displacement;discrepancies"
+  doi: "10.1109/IEMENTech60402.2023.10423502"
+  serial-number:
+    doi: "10.1109/IEMENTech60402.2023.10423502"
+
+UN17goals:
+  type: web
+  title: "THE 17 GOALS"
+  author: "United Nations"
+  publisher: "United Nations"
+  url: "https://sdgs.un.org/goals"
+
+ren2024:
+  type: article
+  title: "Reconciling the contrasting narratives on the environmental impact of large language models"
+  author: 
+  - name: "Shaolei Ren" 
+  - name: "Bill Tomlinson" 
+  - name: "Rebecca W Black" 
+  - name: "Andrew W Torrance"
+  journal: "Scientific Reports"
+  volume: "14"
+  number: "1"
+  pages: "26310"
+  date: 2024
+  publisher: "Nature Publishing Group UK London"
+  doi: 10.1038/s41598-024-76682-6
+  serial-number:
+    doi: 10.1038/s41598-024-76682-6
+
+fei2023:
+  type: article
+  author: 
+  - name: "Pengfei Li"
+  - name: "Jianyi Yang"
+  - name: "Mohammad A Islam" 
+  - name: "Shaolei Ren"
+  copyright: "http://arxiv.org/licenses/nonexclusive-distrib/1.0"
+  language: "eng"
+  title: "Making AI Less 'Thirsty': Uncovering and Addressing the Secret Water Footprint of AI Models"
+  date: 2023
+
+BrownAndrew2025RLIG:
+  type: article
+  date: 2025
+  author: 
+  - name: "Andrew Brown"
+  - name: "Li Zhang"
+  - name: "Piyushkumar Banugariya"
+  booktitle: "IEEE International Conference on Networking, Sensing and Control (Online)"
+  isbn: 9798331597498
+  issn: 2766-8665
+  language: "eng"
+  pages: 409-414
+  publisher: "IEEE"
+  doi: 10.1109/NSC63798.2025.11035372
+  serial-number:
+    doi: 10.1109/NSC63798.2025.11035372
+  title: "Reinforcement Learning Inspired Genetic Algorithm for Solving Global Optimisation Problems"
+
+QuanChecng2021Ballistic:
+  type: article
+  author: 
+  - name: Quan Cheng
+  - name: Derong Chen
+  - name: Jiulu Gong
+  booktitle: "2021 IEEE International Conference on Unmanned Systems (ICUS)"
+  title: "Weapon-target Assignment of Ballistic Missiles Based on Q-Learning and Genetic Algorithm"
+  date: 2021
+  pages: 908-912
+  keywords: "Missiles;Q-learning;Conferences;Sociology;Decision making;Computational efficiency;Statistics;ballistic missile;weapon target assignment;Q-Learning;genetic algorithm"
+  doi: "10.1109/ICUS52573.2021.9641190"
+  serial-number:
+    doi: "10.1109/ICUS52573.2021.9641190"
+
+
+ijgi14090347:
+  type: article
+  author:
+  - name: Zixuan Zhao
+  - name: Shaohua Wang
+  - name: Cheng Su
+  - name: Haojian Liang
+  title: "Multi-Size Facility Allocation Under Competition: A Model with Competitive Decay and Reinforcement Learning-Enhanced Genetic Algorithm"
+  journal: "ISPRS International Journal of Geo-Information"
+  volume: 14
+  date: 2025
+  number: 9
+  article-number: 347
+  url: "https://www.mdpi.com/2220-9964/14/9/347"
+  issn: "2220-9964"
+  doi: "10.3390/ijgi14090347"
+  serial-number:
+    doi: "10.3390/ijgi14090347"
+
+clrsalgorithms:
+  type: book
+  date: 2009
+  author: 
+  - name: Thomas H. Cormen
+  - name: Charles E. Leiserson
+  - name: Ronald L. Rivest
+  - name: Clifford Stein
+  address: "Cambridge, Mass"
+  booktitle: "Introduction to algorithms"
+  edition: 3
+  isbn: 9780262270830
+  keywords: "Computer programming ; Computer algorithms"
+  language: "eng"
+  publisher: "MIT Press"
+  title: "Introduction to algorithms" 
+  url: https://mitpress.mit.edu/9780262033848/introduction-to-algorithms/
+
+iso_iec_22989_dis:
+  type: web
+  title: "Artificial intelligence concepts and terminology"
+  number: "ISO/IEC 22989"
+  status: "DIS (Draft International Standard), ed-1 v1"
+  author: 
+  - name: "International Organization for Standardization (ISO)"
+  - name: "International Electrotechnical Commission (IEC)"
+  organization: "International Organization for Standardization (ISO) ; International Electrotechnical Commission (IEC)"
+  url: "https://www.iso.org/obp/ui#iso:std:iso-iec:22989:dis:ed-1:v1:en"
+  accessed: "2026-05-27"
+  note: "ISO Online Browsing Platform entry for the DIS (draft) — use for standard terminology and definitions."

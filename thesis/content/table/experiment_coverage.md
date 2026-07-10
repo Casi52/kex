@@ -1,0 +1,3 @@
+| profile | raw_rows | final_rows | wall_density_levels | maze_count | trained_methods                                                      | diagnostic_baselines                      | checkpoint_steps      |
+| ------- | -------- | ---------- | ------------------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------- | --------------------- |
+| core    | 468      | 288        | 0.15, 0.25, 0.35    | 9          | q_learning, ga_reward, ga_shaped, ga_to_q_learning, q_learning_to_ga | random_walk, greedy_manhattan, bfs_oracle | 50000, 100000, 150000 |
